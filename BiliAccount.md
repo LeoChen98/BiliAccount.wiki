@@ -1,3 +1,50 @@
 ## 项目结构
-类名|描述
---|--
+<table>
+  <thead>
+    <td>文件</td>
+    <td>类名</td>
+    <td>关键字</td>
+    <td>描述</td>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Account.cs</td>
+      <td>Account</td>
+      <td>public</td>
+      <td>账号信息模板</td>
+    </tr>
+    <tr>
+      <td>Http.cs</td>
+      <td>Http</td>
+      <td>internal</td>
+      <td>Http请求实现</td>
+    </tr>
+    <tr>
+      <td>RSA.cs</td>
+      <td>RSA</td>
+      <td>internal</td>
+      <td>RSA加解密实现</td>
+    </tr>
+    <tr>
+      <td>Framework4.0Methods\Stream4Methods.cs</td>
+      <td>Stream4Methods</td>
+      <td>internal</td>
+      <td>基于QRCoder 1.3.5的本地化实现<br/>.net standard 2.0下直接调用QRCoder 1.3.6的dll，不携带该类。</td>
+    </tr>
+    <tr>
+      <td>Framework4.0Methods\String4Methods.cs</td>
+      <td>String4Methods</td>
+      <td>internal</td>
+    </tr>
+    <tr>
+      <td>Framework4.0Methods\String4Methods.cs</td>
+      <td>String4Methods</td>
+      <td>internal</td>
+    </tr>
+    <tr>
+      <td>Framework4.0Methods\String4Methods.cs</td>
+      <td>String4Methods</td>
+      <td>internal</td>
+    </tr>
+  </tbody>
+</table>
