@@ -2,8 +2,8 @@
 命名空间|描述
 ----|--
 [BiliAccount](#BiliAccount)|包含账号信息模板和公共功能实现
-BiliAccount.Core|核心功能实现
-BiliAccount.Linq|外部调用接口
+[BiliAccount.Core](/LeoChen98/BiliAccount/wiki/BiliAccount.Core)|核心功能实现
+[BiliAccount.Linq](/LeoChen98/BiliAccount/wiki/BiliAccount.Linq)|外部调用接口
 
 ## BiliAccount
 <table>
