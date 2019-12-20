@@ -1,4 +1,4 @@
-## 项目结构
+## 工程结构
 <table>
   <thead>
     <td>文件</td>
@@ -29,7 +29,7 @@
       <td>Framework4.0Methods\Stream4Methods.cs</td>
       <td>Stream4Methods</td>
       <td>internal</td>
-      <td>基于QRCoder 1.3.5的本地化实现<br/>.net standard 2.0下直接调用QRCoder 1.3.6的dll，不携带该类。</td>
+      <td rowspan="8"><strong>基于QRCoder 1.3.5的本地化实现</strong><br/>.net standard 2.0下直接调用QRCoder 1.3.6的dll，不携带该类。</td>
     </tr>
     <tr>
       <td>Framework4.0Methods\String4Methods.cs</td>
@@ -37,13 +37,28 @@
       <td>internal</td>
     </tr>
     <tr>
-      <td>Framework4.0Methods\String4Methods.cs</td>
-      <td>String4Methods</td>
+      <td>QRCode\AbstractQRCode.cs</td>
+      <td>AbstractQRCode</td>
       <td>internal</td>
     </tr>
     <tr>
-      <td>Framework4.0Methods\String4Methods.cs</td>
-      <td>String4Methods</td>
+      <td>QRCode\PayloadGenerator.cs</td>
+      <td>PayloadGenerator</td>
+      <td>internal</td>
+    </tr>
+    <tr>
+      <td>QRCode\QRCode.cs</td>
+      <td>QRCode</td>
+      <td>internal</td>
+    </tr>
+    <tr>
+      <td>QRCode\QRCodeData.cs</td>
+      <td>QRCodeData</td>
+      <td>internal</td>
+    </tr>
+    <tr>
+      <td>QRCode\QRCodeGenerator.cs</td>
+      <td>QRCodeGenerator</td>
       <td>internal</td>
     </tr>
   </tbody>
