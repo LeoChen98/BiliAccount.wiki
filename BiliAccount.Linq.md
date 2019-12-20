@@ -132,7 +132,7 @@ QrCodeStatus_Changed|QrCodeStatus_Changed_Handle|二维码登录状态变更事�
 ---|--|--
 [CancelLogin](#CancelLogin)|void|取消登录
 [DeleteObject](#DeleteObject)|bool|删除对象
-[GetQrCodeImageSource](#GetQrCodeImageSource)|System.Windows.Media.ImageSource|获取WPF显示用的ImageSource<br/>`.net standard 2.0`下无此方法
+[GetQrCodeImageSource](#GetQrCodeImageSource)|System.Windows.Media.ImageSource|获取WPF显示用的ImageSource<br/>`.net standard`和`.net core`下无此方法
 [LoginByQrCode](#LoginByQrCode)|System.Drawing.Bitmap|用二维码登录
 
 ## 内部方法
@@ -210,7 +210,7 @@ System.Windows.Media.ImageSource
 二维码图片ImageSource实例
 
 #### 注意
-`.net standard 2.0`下无此方法
+`.net standard`和`.net core`下无此方法
 
 ### LoginByQrCode
 #### 原型
