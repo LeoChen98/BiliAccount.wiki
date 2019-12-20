@@ -1,6 +1,6 @@
 Welcome to the BiliAccount wiki!
 
-## 项目结构
+## 解决方案结构
 项目名|备注
 --|--
 [BiliAccount](/LeoChen98/BiliAccount/wiki/BiliAccount)|BiliAccount类库
