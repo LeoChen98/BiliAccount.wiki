@@ -1,5 +1,4 @@
-# BiliAccount.Core
-## 命名空间结构
+# 命名空间结构
 <table>
   <thead>
     <td>文件</td>
@@ -22,8 +21,8 @@
   </tbody>
 </table>
 
-## ByPassword
-### 公开属性
+# ByPassword
+## 公开属性
 属性名|类型|描述
 ---|--|--
 Appkey|string|Appkey
@@ -31,12 +30,12 @@ Appsecret|string|Appsecret
 Build|string|Build
 User_Agent|string|User_Agent
 
-### 私有属性
+## 私有属性
 属性名|类型|描述
 ---|--|--
 TimeStamp|long|Unix时间戳
 
-### 公开方法
+## 公开方法
 方法名|返回类型|描述
 ---|--|--
 [DoLogin](#DoLogin)|void|登录
@@ -49,14 +48,14 @@ TimeStamp|long|Unix时间戳
 [RefreshToken](#RefreshToken)|System.DateTime?|token续期
 [SSO](#SSO)|object[]|SSO换取Cookies
 
-### 私有方法
+## 私有方法
 方法名|返回类型|描述
 ---|--|--
 GetMD5|string|获取字符串md5
 GetSign|string|获取参数签名
 UrlEncode|string|UrlEncode
 
-### 私有类
+## 私有类
 类名|描述
 --|--
 DoLogin_DataTemplete|登录数据模板
@@ -67,122 +66,122 @@ RefreshToken_DataTemplete|token续期数据模板
 
 ***
 
-### 公开方法
-#### DoLogin
-##### 原型
+## 公开方法
+### DoLogin
+#### 原型
 ```C#
 public static void DoLogin(ref Account account)
 ```
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 `ref` account|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)|账号信息实例
 
-#### DoLoginWithCatpcha
-##### 原型
+### DoLoginWithCatpcha
+#### 原型
 ```C#
 public static void DoLoginWithCatpcha(string captcha, ref Account account)
 ```
 
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 captcha|string|验证码字符
 `ref` account|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)|账号信息实例
 
-#### GetCaptcha
-##### 原型
+### GetCaptcha
+#### 原型
 ```C#
 public static Bitmap GetCaptcha(ref Account account)
 ```
 
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 `ref` account|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)|账号信息实例
 
-##### 返回值
+#### 返回值
 System.Drawing.Bitmap
 验证码图片
 
-#### EncryptPwd
-###### 原型
+### EncryptPwd
+#### 原型
 ```C#
 public static string EncryptPwd(string password, string key, string hash)
 ```
 
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 password|string|账号信息实例
 key|string|key
 hash|string|hash
 
-##### 返回值
+#### 返回值
 string
 加密后的密码
 
-#### GetKey
-##### 原型
+### GetKey
+#### 原型
 ```C#
 public static void GetKey(out string hash, out string key, out CookieCollection cookies)
 ```
 
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 `out` hash|string|输出hash
 `out` key|string|输出key
 `out` CookieCollection|System.Net.CookieCollection|输出cookies集合实例
 
-#### Init
-##### 原型
+### Init
+#### 原型
 ```C#
 public static void Init()
 ```
 
-#### IsTokenAvailable
-##### 原型
+### IsTokenAvailable
+#### 原型
 ```C#
 public static bool IsTokenAvailable(string access_token)
 ```
 
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 access_token|bool|AccessToken
 
-##### 返回值
+#### 返回值
 bool AccessToken是否可用
 
-#### RefreshToken
-##### 原型
+### RefreshToken
+#### 原型
 ```C#
 public static DateTime? RefreshToken(string access_token, string refresh_token)
 ```
 
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 access_token|string|AccessToken
 refresh_token|string|RefreshToken
 
-##### 返回值
+#### 返回值
 System.DateTime?
 新的AccessToken过期时间
 
-#### SSO
-##### 原型
+### SSO
+#### 原型
 ```C#
 public static object[] SSO(string access_token)
 ```
 
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 access_token|string|AccessToken
 
-##### 返回值
+#### 返回值
 object[]
 
 索引|类型|描述
@@ -192,74 +191,74 @@ object[]
 2|System.DateTime|过期时间（相当于[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)的`Expires_Cookies`）
 3|System.Net.CookieCollection|Cookies集合实例（相当于[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)的`Cookies`）
 
-### 私有方法
-#### GetMD5
-##### 原型
+## 私有方法
+### GetMD5
+#### 原型
 ```C#
 private static string GetMD5(string str)
 ```
 
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 str|string|要获取MD5的字符串
 
-##### 返回值
+#### 返回值
 string
 MD5字符串
 
-#### GetSign
-##### 原型
+### GetSign
+#### 原型
 ```C#
 private static string GetSign(string strReq)
 ```
 
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 strReq|string|请求字符串
 
-##### 返回值
+#### 返回值
 string
 签名字符串
 
-#### UrlEncode
-##### 原型
+### UrlEncode
+#### 原型
 ```C#
 private static string UrlEncode(string str)
 ```
 
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 str|string|要urlencode的字符串
 
-##### 返回值
+#### 返回值
 string
 urlencode后的字符串
 
 ***
 
-## ByQrCode
-### 私有字段
+# ByQrCode
+## 私有字段
 字段名|类型|描述
 ---|--|--
 Monitor|System.Threading.Timer|状态监视器
 Refresher|System.Threading.Timer|刷新监视器
 
-### 公开方法
+## 公开方法
 方法名|返回类型|描述
 ---|----|--
 [CancelLogin](#CancelLogin)|void|取消登录
 [GetQrcode](#GetQrcode)|System.Drawing.Bitmap|获取登陆二维码
 
-### 私有方法
+## 私有方法
 方法名|返回类型|描述
 ---|----|--
 [MonitorCallback](#MonitorCallback)|void|状态监视器回调
 [RefresherCallback](#RefresherCallback)|void|刷新监视器回调
 
-### 私有类
+## 私有类
 类名|描述
 --|--
 GetQrcode_DataTemplete|获取二维码的数据模板
@@ -267,38 +266,38 @@ MonitorCallBack_Templete|状态监视器回调数据模板
 
 ***
 
-### 公开方法
-#### CancelLogin
-##### 原型
+## 公开方法
+### CancelLogin
+#### 原型
 ```C#
 public static void CancelLogin()
 ```
 
-#### GetQrcode
-##### 原型
+### GetQrcode
+#### 原型
 ```C#
 public static Bitmap GetQrcode()
 ```
 
-### 私有方法
-#### MonitorCallback
-##### 原型
+## 私有方法
+### MonitorCallback
+#### 原型
 ```C#
 private static void MonitorCallback(object o)
 ```
 
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 o|object|(空)
 
-#### RefresherCallback
-##### 原型
+### RefresherCallback
+#### 原型
 ```C#
 private static void RefresherCallback(object state)
 ```
 
-##### 参数
+#### 参数
 参数名|类型|描述
 ---|--|--
 state|object|(空)
