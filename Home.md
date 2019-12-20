@@ -3,8 +3,8 @@ Welcome to the BiliAccount wiki!
 ## 项目结构
 项目名|备注
 --|--
-[BiliAccount]()|BiliAccount类库
-[BiliAccount.TestProject]()|测试工程
+[BiliAccount](/LeoChen98/BiliAccount/wiki/BiliAccount)|BiliAccount类库
+[BiliAccount.TestProject](/LeoChen98/BiliAccount/wiki/BiliAccount.TestProject)|测试工程
 
 ## 支持与依赖
 框架|版本|依赖
