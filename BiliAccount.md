@@ -6,6 +6,7 @@
 [BiliAccount.Linq](/LeoChen98/BiliAccount/wiki/BiliAccount.Linq)|外部调用接口
 
 ## BiliAccount
+### 命名空间结构
 <table>
   <thead>
     <td>文件</td>
