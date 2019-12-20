@@ -16,7 +16,7 @@
   <tbody>
     <tr>
       <td>Account.cs</td>
-      <td><a herf="#Account">Account</a></td>
+      <td><a href="#Account">Account</a></td>
       <td>public</td>
       <td>账号信息模板</td>
     </tr>
@@ -72,3 +72,31 @@
 </table>
 
 ### Account
+成员|类型|描述
+--|--|--
+AccessToken|string|AccessToken
+CaptchaPic|Bitmap|验证码图片
+Cookies|CookieCollection|Cookies集合
+CsrfToken|string|csrf值
+EncryptedPassword|string|加密后的密码
+Expires_AccessToken|DateTime|AccessToken的过期时间
+Expires_Cookies|DateTime|Cookies的过期时间
+LoginStatus|LoginStatusEnum|登录状态
+Password|string|密码
+RefreshToken|string|RefreshToken
+strCookies|string|Cookies字符串
+Tel|string|短信验证的手机号
+Uid|string|登录uid
+Url|string|短信验证的url
+UserName|string|账号登录名
+[LoginStatusEnum](#LoginStatusEnum)|enum|登录状态枚举
+
+#### LoginStatusEnum
+枚举名|值|描述
+---|-|--
+NeedTelVerify|-3|手机验证(验证成功后重新登录）
+NeedCaptcha|-2|图片验证码
+WrongPassword|-1|密码错误
+None|0|未登录
+ByQrCode|1|二维码登录成功
+ByPassword|2|账号密码登录成功
