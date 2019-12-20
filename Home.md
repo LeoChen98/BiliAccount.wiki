@@ -4,11 +4,12 @@
 [BiliAccount](/LeoChen98/BiliAccount/wiki/BiliAccount)|BiliAccount类库
 [BiliAccount.TestProject](/LeoChen98/BiliAccount/wiki/BiliAccount.TestProject)|测试工程
 
-# 支持与依赖
+## 支持与依赖
 框架|版本|依赖
 ---|---|---
 .net framework|≥3.5|（无）
-.net standard|2.0|Newtonsoft.Json (≥ 12.0.3)<br/>QRCoder (≥ 1.3.6)<br/>System.Drawing.Common (≥ 4.7.0)
+.net standard|≥2.0|Newtonsoft.Json (≥ 12.0.3)<br/>QRCoder (≥ 1.3.6)<br/>System.Drawing.Common (≥ 4.7.0)
+.net core|≥3.0|Newtonsoft.Json (≥ 12.0.3)<br/>QRCoder (≥ 1.3.6)<br/>System.Drawing.Common (≥ 4.7.0)
 
 # 获取与使用
 
@@ -19,10 +20,10 @@
 
 工具|命令/代码
 --|--
-Package Manager|`Install-Package BiliAccount -Version 2.0.0.7`
-.NET CLI|`dotnet add package BiliAccount --version 2.0.0.7`
-PackageReference|`<PackageReference Include="BiliAccount" Version="2.0.0.7" />`
-Packet CLI|`paket add BiliAccount --version 2.0.0.7`
+Package Manager|`Install-Package BiliAccount -Version 2.0.3.10`
+.NET CLI|`dotnet add package BiliAccount --version 2.0.3.10`
+PackageReference|`<PackageReference Include="BiliAccount" Version="2.0.3.10" />`
+Packet CLI|`paket add BiliAccount --version 2.0.3.10`
 
 # 测试
 ## 方案1
