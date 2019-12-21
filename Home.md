@@ -25,6 +25,36 @@ Package Manager|`Install-Package BiliAccount -Version 2.0.3.10`
 PackageReference|`<PackageReference Include="BiliAccount" Version="2.0.3.10" />`
 Packet CLI|`paket add BiliAccount --version 2.0.3.10`
 
+# 后端配置
+本类库默认不需要进行后端配置，`zhangbudademao.com`将提供后端服务并将资源维护在最新版本。但如有需要，可将`Init.json`中值修改完毕后上传到自己的服务器，并将[`Core.cs`](/LeoChen98/BiliAccount/wiki/BiliAccount.Core)中[`ByPassword.Init`](/LeoChen98/BiliAccount/wiki/BiliAccount.Core#Init)的请求地址改为自己的地址。
+## 示例
+```C#
+/// <summary>
+/// 初始化登录模块
+/// </summary>
+public static void Init()
+{
+    string str = Http.GetBody("http://abc.sample.com/Init.json");
+
+    if (!string.IsNullOrEmpty(str))
+    {
+#if NETSTANDARD2_0 || NETCORE3_0
+        Init_DataTemplete obj = JsonConvert.DeserializeObject<Init_DataTemplete>(str);
+#else
+        Init_DataTemplete obj = (new JavaScriptSerializer()).Deserialize<Init_DataTemplete>(str);
+#endif
+        Appkey = obj.appkey;
+        Appsecret = obj.appsecret;
+        Build = obj.build;
+        User_Agent = obj.user_agent;
+    }
+    else
+    {
+        throw new Exception("Login module initialization failure.");
+    }
+}
+```
+
 # 测试
 ## 方案1
 将解决方案启动项目设置为`BiliAccount.TestProject`，正常调试。
