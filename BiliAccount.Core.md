@@ -140,6 +140,36 @@ public static void GetKey(out string hash, out string key, out CookieCollection 
 public static void Init()
 ```
 
+#### 其他
+本函数用于与后端服务器交互获取登录请求参数，默认无需修改，`zhangbudademao.com`将提供后端服务并将请求资源维护在最新版本；但如有需要可以自行修改`Init.json`上传自己的服务器，并修改本函数请求地址使用私有后端。
+##### 示例
+```C#
+/// <summary>
+/// 初始化登录模块
+/// </summary>
+public static void Init()
+{
+    string str = Http.GetBody("http://abc.sample.com/Init.json");
+
+    if (!string.IsNullOrEmpty(str))
+    {
+#if NETSTANDARD2_0 || NETCORE3_0
+        Init_DataTemplete obj = JsonConvert.DeserializeObject<Init_DataTemplete>(str);
+#else
+        Init_DataTemplete obj = (new JavaScriptSerializer()).Deserialize<Init_DataTemplete>(str);
+#endif
+        Appkey = obj.appkey;
+        Appsecret = obj.appsecret;
+        Build = obj.build;
+        User_Agent = obj.user_agent;
+    }
+    else
+    {
+        throw new Exception("Login module initialization failure.");
+    }
+}
+```
+
 ### IsTokenAvailable
 #### 原型
 ```C#
