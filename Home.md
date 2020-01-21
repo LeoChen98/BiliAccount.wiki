@@ -20,10 +20,10 @@
 
 工具|命令/代码
 --|--
-Package Manager|`Install-Package BiliAccount -Version 2.0.3.10`
-.NET CLI|`dotnet add package BiliAccount --version 2.0.3.10`
-PackageReference|`<PackageReference Include="BiliAccount" Version="2.0.3.10" />`
-Packet CLI|`paket add BiliAccount --version 2.0.3.10`
+Package Manager|`Install-Package BiliAccount -Version 2.2.0.12`
+.NET CLI|`dotnet add package BiliAccount --version 2.2.0.12`
+PackageReference|`<PackageReference Include="BiliAccount" Version="2.2.0.12" />`
+Packet CLI|`paket add BiliAccount --version 2.2.0.12`
 
 # 后端配置
 本类库默认不需要进行后端配置，`zhangbudademao.com`将提供后端服务并将资源维护在最新版本。但如有需要，可将`Init.json`中值修改完毕后上传到自己的服务器，并将[`Core.cs`](/LeoChen98/BiliAccount/wiki/BiliAccount.Core)中[`ByPassword.Init`](/LeoChen98/BiliAccount/wiki/BiliAccount.Core#Init)的请求地址改为自己的地址。
