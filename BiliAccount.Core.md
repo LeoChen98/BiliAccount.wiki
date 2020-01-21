@@ -51,10 +51,10 @@ TimeStamp|long|Unix时间戳
 ## 私有方法
 方法名|返回类型|描述
 ---|--|--
-GetMD5|string|获取字符串md5
-GetSign|string|获取参数签名
-LoginSuccess|void|初步登录成功判断
-UrlEncode|string|UrlEncode
+[GetMD5](#GetMD5)|string|获取字符串md5
+[GetSign](#GetSign)|string|获取参数签名
+[LoginSuccess](#LoginSuccess)|void|初步登录成功判断
+[UrlEncode](#UrlEncode)|string|UrlEncode
 
 ## 私有类
 类名|描述
