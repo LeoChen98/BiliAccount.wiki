@@ -95,6 +95,7 @@ UserName|string|账号登录名
 #### LoginStatusEnum
 枚举名|值|描述
 ---|-|--
+NeedSafeVerify|-4|设备安全验证
 NeedTelVerify|-3|手机验证(验证成功后重新登录）
 NeedCaptcha|-2|图片验证码
 WrongPassword|-1|密码错误
