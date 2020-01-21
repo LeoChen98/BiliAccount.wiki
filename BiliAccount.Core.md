@@ -53,6 +53,7 @@ TimeStamp|long|Unix时间戳
 ---|--|--
 GetMD5|string|获取字符串md5
 GetSign|string|获取参数签名
+LoginSuccess|void|初步登录成功判断
 UrlEncode|string|UrlEncode
 
 ## 私有类
@@ -251,6 +252,18 @@ strReq|string|请求字符串
 #### 返回值
 string
 签名字符串
+
+### LoginSuccess
+#### 原型
+```C#
+private static void LoginSuccess(DoLogin_DataTemplete obj, ref Account account)
+```
+
+#### 参数
+参数名|类型|描述
+---|--|--
+obj|DoLogin_DataTemplete|登录返回数据体
+`ref` account|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)|账号信息实例
 
 ### UrlEncode
 #### 原型
