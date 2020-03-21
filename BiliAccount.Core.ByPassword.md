@@ -28,7 +28,6 @@ TimeStamp|long|Unix时间戳
 --|--
 DoLogin_DataTemplete|登录数据模板
 GetKey_DataTemplete|GetKey返回值的数据模板
-Init_DataTemplete|初始化数据模板
 IsTokenAvailable_DataTemplete|检查token可用性数据模板
 RefreshToken_DataTemplete|token续期数据模板
 
