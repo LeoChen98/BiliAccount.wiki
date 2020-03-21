@@ -4,6 +4,7 @@
 [BiliAccount](#BiliAccount)|包含账号信息模板和公共功能实现
 [BiliAccount.Core](/LeoChen98/BiliAccount/wiki/BiliAccount.Core)|核心功能实现
 [BiliAccount.Linq](/LeoChen98/BiliAccount/wiki/BiliAccount.Linq)|外部调用接口
+[BiliAccount.Exceptions](/LeoChen98/BiliAccount/wiki/BiliAccount.Exceptions)|公用错误命名空间
 
 ## BiliAccount
 ### 命名空间结构
