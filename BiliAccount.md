@@ -37,7 +37,7 @@
       <td>Framework4.0Methods\Stream4Methods.cs</td>
       <td>Stream4Methods</td>
       <td>internal</td>
-      <td rowspan="8"><strong>基于QRCoder 1.3.5的本地化实现</strong><br/>.net standard 2.0下直接调用QRCoder 1.3.6的dll，不携带该类。</td>
+      <td rowspan="7"><strong>基于QRCoder 1.3.5的本地化实现</strong><br/>.net standard 2.0下直接调用QRCoder 1.3.6的dll，不携带该类。</td>
     </tr>
     <tr>
       <td>Framework4.0Methods\String4Methods.cs</td>
@@ -96,9 +96,10 @@ UserName|string|账号登录名
 枚举名|值|描述
 ---|-|--
 NeedSafeVerify|-4|设备安全验证
-NeedTelVerify|-3|手机验证(验证成功后重新登录）
+NeedTelVerify|-3|手机验证
 NeedCaptcha|-2|图片验证码
 WrongPassword|-1|密码错误
 None|0|未登录
 ByQrCode|1|二维码登录成功
 ByPassword|2|账号密码登录成功
+BySMS|3|短信登录成功
