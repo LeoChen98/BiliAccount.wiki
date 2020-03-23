@@ -7,12 +7,13 @@ TimeStamp|long|Unix时间戳
 方法名|返回类型|描述
 ---|--|--
 [DoLogin](#DoLogin)|void|登录
-[DoLoginWithCatpcha](#DoLoginWithCatpcha)|void|登录（带验证码）
+[DoLoginWithCatpcha](#DoLoginWithCatpcha)|void|登录（带验证码。在当前版本api中已鲜见图片验证码，该方法已弃用。）
 [GetCaptcha](#GetCaptcha)|System.Drawing.Bitmap|获取/刷新验证码图片
 [EncryptPwd](#EncryptPwd)|string|密码加密
 [GetKey](#GetKey)|void|获取key
 [IsTokenAvailable](#IsTokenAvailable)|bool|检查token可用性
 [RefreshToken](#RefreshToken)|System.DateTime?|token续期
+[Revoke](#Revoke)|void|注销登录
 [SSO](#SSO)|object[]|SSO换取Cookies
 
 ## 私有方法
@@ -47,6 +48,7 @@ public static void DoLogin(ref Account account)
 ### DoLoginWithCatpcha
 #### 原型
 ```C#
+[Obsolete("在当前版本api中已鲜见图片验证码，该方法已弃用。")]
 public static void DoLoginWithCatpcha(string captcha, ref Account account)
 ```
 
@@ -130,6 +132,25 @@ refresh_token|string|RefreshToken
 #### 返回值
 System.DateTime?
 新的AccessToken过期时间
+
+### Revoke
+#### 原型
+```C#
+public static void Revoke(ref Account account)
+```
+
+#### 参数
+参数名|类型|描述
+---|--|--
+`ref` account|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Acount)|账号实例
+
+#### 错误
+类名|描述
+--|--
+[Exceptions.Revoke_Exception](/LeoChen98/BiliAccount/wiki/BiliAccount.Exceptions)|注销错误
+
+#### 说明
+注销成功后返回一个`new` [Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Acount)
 
 ### SSO
 #### 原型
