@@ -64,7 +64,7 @@ tel|string|手机号
 #### 错误
 类名|描述
 --|--
-[Exceptions.SMS_Send_Exception](/LeoChen98/BiliAccount/wiki/BiliAccount.Exceptions#SMS_Send_Exception)|发送短信错误
+[Exceptions.SMS_Send_Exception](/LeoChen98/BiliAccount/wiki/BiliAccount.Exceptions)|发送短信错误
 
 #### 返回值
 string
