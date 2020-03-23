@@ -26,7 +26,7 @@ PackageReference|`<PackageReference Include="BiliAccount" Version="2.2.0.12" />`
 Packet CLI|`paket add BiliAccount --version 2.2.0.12`
 
 # 后端配置
-本类库默认不需要进行后端配置，`zhangbudademao.com`将提供后端服务并将资源维护在最新版本。但如有需要，可将`Init.json`中值修改完毕后上传到自己的服务器，并将[`Core\Config.cs`](/LeoChen98/BiliAccount/wiki/BiliAccount.Core.Config)中[`init_url`](/LeoChen98/BiliAccount/wiki/BiliAccount.Core.Config#公开变量)的请求地址改为自己的地址。
+本类库默认不需要进行后端配置，`zhangbudademao.com`将提供后端服务并将资源维护在最新版本。但如有需要，可将`Init.json`中值修改完毕后上传到自己的服务器，并将[`Core\Config.cs`](/LeoChen98/BiliAccount/wiki/BiliAccount.Core.Config)中[`init_url`](/LeoChen98/BiliAccount/wiki/BiliAccount.Core.Config#私有常量)的请求地址改为自己的地址。
 ## 示例
 ```C#
         /// <summary>
