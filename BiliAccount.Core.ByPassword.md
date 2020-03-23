@@ -45,7 +45,7 @@ public static void DoLogin(ref Account account)
 ---|--|--
 `ref` account|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)|账号信息实例
 
-### DoLoginWithCatpcha
+### DoLoginWithCatpcha（已弃用）
 #### 原型
 ```C#
 [Obsolete("在当前版本api中已鲜见图片验证码，该方法已弃用。")]
@@ -58,7 +58,7 @@ public static void DoLoginWithCatpcha(string captcha, ref Account account)
 captcha|string|验证码字符
 `ref` account|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)|账号信息实例
 
-### GetCaptcha
+### GetCaptcha（已弃用）
 #### 原型
 ```C#
 [Obsolete("在当前版本api中已鲜见图片验证码，该方法已弃用。")]
