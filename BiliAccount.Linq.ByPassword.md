@@ -3,8 +3,9 @@
 ---|--|--
 [IsTokenAvailable](#IsTokenAvailable)|bool|检查token可用性
 [LoginByPassword](#LoginByPassword)|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)|用账号密码登录
-[LoginByPasswordWithCaptcha](#LoginByPasswordWithCaptcha)|void|带验证码的账号密码登录
+[LoginByPasswordWithCaptcha](#LoginByPasswordWithCaptcha)|void|登录（带验证码。在当前版本api中已鲜见图片验证码，该方法已弃用。）
 [RefreshToken](#RefreshToken)|System.DateTime?|token续期
+[Revoke](#Revoke)|void|注销登录
 [SSO](#SSO)|object[]|SSO
 
 ***
@@ -42,6 +43,7 @@ password|string|密码
 ### LoginByPasswordWithCaptcha
 #### 原型
 ```C#
+[Obsolete("在当前版本api中已鲜见图片验证码，该方法已弃用。")]
 public static void LoginByPasswordWithCaptcha(string Captcha, ref Account account)
 ```
 #### 参数
@@ -64,6 +66,25 @@ refresh_token|string|AccessToken
 #### 返回值
 System.DateTime?
 新的Token过期时间
+
+### Revoke
+#### 原型
+```C#
+public static void Revoke(ref Account account)
+```
+
+#### 参数
+参数名|类型|描述
+---|--|--
+`ref` account|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Acount)|账号实例
+
+#### 错误
+类名|描述
+--|--
+[Exceptions.Revoke_Exception](/LeoChen98/BiliAccount/wiki/BiliAccount.Exceptions)|注销错误
+
+#### 说明
+注销成功后返回一个`new` [Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Acount)
 
 ### SSO
 #### 原型
