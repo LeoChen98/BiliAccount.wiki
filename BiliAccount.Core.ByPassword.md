@@ -8,7 +8,7 @@ TimeStamp|long|Unix时间戳
 ---|--|--
 [DoLogin](#DoLogin)|void|登录
 [DoLoginWithCatpcha](#DoLoginWithCatpcha)|void|登录（带验证码。在当前版本api中已鲜见图片验证码，该方法已弃用。）
-[GetCaptcha](#GetCaptcha)|System.Drawing.Bitmap|获取/刷新验证码图片
+[GetCaptcha](#GetCaptcha)|System.Drawing.Bitmap|获取/刷新验证码图片（在当前版本api中已鲜见图片验证码，该方法已弃用。）
 [EncryptPwd](#EncryptPwd)|string|密码加密
 [GetKey](#GetKey)|void|获取key
 [IsTokenAvailable](#IsTokenAvailable)|bool|检查token可用性
@@ -61,6 +61,7 @@ captcha|string|验证码字符
 ### GetCaptcha
 #### 原型
 ```C#
+[Obsolete("在当前版本api中已鲜见图片验证码，该方法已弃用。")]
 public static Bitmap GetCaptcha(ref Account account)
 ```
 
