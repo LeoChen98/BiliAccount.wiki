@@ -77,9 +77,12 @@
 成员|类型|描述
 --|--|--
 AccessToken|string|AccessToken
+Buvid|string|Buvid/local_id
 CaptchaPic|Bitmap|验证码图片
 Cookies|CookieCollection|Cookies集合
 CsrfToken|string|csrf值
+DeviceGuid|string|设备标识
+DeviceId|string|device_id/bili_local_id
 EncryptedPassword|string|加密后的密码
 Expires_AccessToken|DateTime|AccessToken的过期时间
 Expires_Cookies|DateTime|Cookies的过期时间
