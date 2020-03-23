@@ -17,3 +17,8 @@ Version|string|Version
 类名|描述
 --|--
 Init_DataTemplete|初始化数据模板
+
+## 私有常量
+常量名|类型|描述
+---|--|--
+init_url|string|后端配置文件地址（如非必要请勿修改）默认为`http://ctrl.zhangbudademao.com/118/Init.json`
