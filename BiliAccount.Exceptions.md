@@ -13,5 +13,17 @@
       <td>public</td>
       <td>发送验证码错误</td>
     </tr>
+    <tr>
+      <td>Exceptions\SMS_NeedGeetest_Exception.cs</td>
+      <td>SMS_NeedGeetest_Exception</td>
+      <td>public</td>
+      <td>发送短信需要极验验证时引发的错误</td>
+    </tr>
+    <tr>
+      <td>Exceptions\Revoke_Exception.cs</td>
+      <td>Revoke_Exception</td>
+      <td>public</td>
+      <td>注销错误</td>
+    </tr>
   </tbody>
 </table>
