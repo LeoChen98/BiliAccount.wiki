@@ -26,34 +26,13 @@ PackageReference|`<PackageReference Include="BiliAccount" Version="2.2.0.12" />`
 Packet CLI|`paket add BiliAccount --version 2.2.0.12`
 
 # 后端配置
-本类库默认不需要进行后端配置，`zhangbudademao.com`将提供后端服务并将资源维护在最新版本。但如有需要，可将`Init.json`中值修改完毕后上传到自己的服务器，并将[`Core\Config.cs`](/LeoChen98/BiliAccount/wiki/BiliAccount.Core.Config)中[构造函数](/LeoChen98/BiliAccount/wiki/BiliAccount.Core.Config#构造函数)的请求地址改为自己的地址。
+本类库默认不需要进行后端配置，`zhangbudademao.com`将提供后端服务并将资源维护在最新版本。但如有需要，可将`Init.json`中值修改完毕后上传到自己的服务器，并将[`Core\Config.cs`](/LeoChen98/BiliAccount/wiki/BiliAccount.Core.Config)中[`init_url`](/LeoChen98/BiliAccount/wiki/BiliAccount.Core.Config#公开变量)的请求地址改为自己的地址。
 ## 示例
 ```C#
-/// <summary>
-/// 初始化登录模块
-/// </summary>
-private Config()
-{
-    string str = Http.GetBody("http://abc.example.com/Init.json");
-
-    if (!string.IsNullOrEmpty(str))
-    {
-#if NETSTANDARD2_0 || NETCORE3_0
-         Init_DataTemplete obj = JsonConvert.DeserializeObject<Init_DataTemplete>(str);
-#else
-         Init_DataTemplete obj = (new JavaScriptSerializer()).Deserialize<Init_DataTemplete>(str);
-#endif
-         Appkey = obj.appkey;
-         Appsecret = obj.appsecret;
-         Build = obj.build;
-         Version = obj.version;
-         IsInited = true;
-     }
-     else
-     {
-         throw new Exception("Login module initialization failure.");
-     }
-}
+        /// <summary>
+        /// 后端配置文件地址（如非必要请勿修改）
+        /// </summary>
+        private const string init_url ="http://abc.example.com/Init.json";
 ```
 
 # 测试
