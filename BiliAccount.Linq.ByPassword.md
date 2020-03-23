@@ -40,7 +40,7 @@ password|string|密码
 [Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)
 账号信息实例
 
-### LoginByPasswordWithCaptcha
+### LoginByPasswordWithCaptcha（已弃用）
 #### 原型
 ```C#
 [Obsolete("在当前版本api中已鲜见图片验证码，该方法已弃用。")]
