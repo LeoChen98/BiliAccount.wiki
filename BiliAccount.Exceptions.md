@@ -8,6 +8,18 @@
   </thead>
   <tbody>
     <tr>
+      <td>Exceptions\InvalidColorValue.cs</td>
+      <td>InvalidColorValue</td>
+      <td>public</td>
+      <td>传入了错误的颜色值</td>
+    </tr>
+    <tr>
+      <td>Exceptions\Revoke_Exception.cs</td>
+      <td>Revoke_Exception</td>
+      <td>public</td>
+      <td>注销错误</td>
+    </tr>
+    <tr>
       <td>Exceptions\SMS_Send_Exception.cs</td>
       <td>SMS_Send_Exception</td>
       <td>public</td>
@@ -18,12 +30,6 @@
       <td>SMS_NeedGeetest_Exception</td>
       <td>public</td>
       <td>发送短信需要极验验证时引发的错误</td>
-    </tr>
-    <tr>
-      <td>Exceptions\Revoke_Exception.cs</td>
-      <td>Revoke_Exception</td>
-      <td>public</td>
-      <td>注销错误</td>
     </tr>
   </tbody>
 </table>
