@@ -21,7 +21,7 @@ QrCodeStatus_Changed|QrCodeStatus_Changed_Handle|二维码登录状态变更事�
 [CancelLogin](#CancelLogin)|void|取消登录
 [DeleteObject](#DeleteObject)|bool|删除对象
 [GetQrCodeImageSource](#GetQrCodeImageSource)|System.Windows.Media.ImageSource|获取WPF显示用的ImageSource<br/>`.net standard`和`.net core`下无此方法
-[LoginByQrCode](#LoginByQrCode)|System.Drawing.Bitmap|用二维码登录
+[LoginByQrCode](#LoginByQrCode)|System.Drawing.Bitmap|用二维码登录(+1重载)
 
 ## 内部方法
 方法名|返回类型|描述
@@ -101,14 +101,53 @@ System.Windows.Media.ImageSource
 `.net standard`和`.net core`下无此方法
 
 ### LoginByQrCode
-#### 原型
+#### LoginByQrCode(string, string, bool)
+##### 原型
 ```C#
-public static Bitmap LoginByQrCode()
+public static Bitmap LoginByQrCode(string strForeground = "#FF000000", string strBackground = "#FFFFFFFF", bool IsBorderVisable = false)
 ```
+##### 参数
+参数名|类型|描述
+---|--|--
+strForeground|string|前景颜色
+strBackground|string|背景颜色
+IsBorderVisable|bool|是否渲染边框
 
-#### 返回值
+##### 返回值
 System.Drawing.Bitmap
 二维码图片
+
+##### 注意
+`strForeground`和`strBackground`不得相等。
+
+##### 错误
+类名|描述
+--|--
+[Exceptions.InvalidColorValue](/LeoChen98/BiliAccount/wiki/BiliAccount.Exceptions)|传入了错误的颜色值
+
+#### LoginByQrCode(System.Drawing.Color, System.Drawing.Color, bool)
+##### 原型
+```C#
+public static Bitmap LoginByQrCode(System.Drawing.Color Foreground, System.Drawing.Color Background, bool IsBorderVisable = false)
+```
+##### 参数
+参数名|类型|描述
+---|--|--
+Foreground|System.Drawing.Color|前景颜色
+Background|System.Drawing.Color|背景颜色
+IsBorderVisable|bool|是否渲染边框
+
+##### 返回值
+System.Drawing.Bitmap
+二维码图片
+
+##### 注意
+`Foreground`和`Background`不得相等。
+
+##### 错误
+类名|描述
+--|--
+[Exceptions.InvalidColorValue](/LeoChen98/BiliAccount/wiki/BiliAccount.Exceptions)|传入了错误的颜色值
 
 ## 内部方法
 ### RaiseQrCodeRefresh
