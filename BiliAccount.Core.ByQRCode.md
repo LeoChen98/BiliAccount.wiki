@@ -34,8 +34,14 @@ public static void CancelLogin()
 ### GetQrcode
 #### 原型
 ```C#
-public static Bitmap GetQrcode()
+public static Bitmap GetQrcode(Color Foreground,Color Background,bool IsBorderVisable)
 ```
+#### 参数
+参数名|类型|描述
+---|--|--
+Foreground|System.Drawing.Color|前景颜色
+Background|System.Drawing.Color|背景颜色
+IsBorderVisable|bool|是否渲染边框
 
 ## 私有方法
 ### MonitorCallback
