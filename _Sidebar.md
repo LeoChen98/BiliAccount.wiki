@@ -1,4 +1,4 @@
-* [Home](wiki)
+* [Home]()
 * [[BiliAccount]]
   * [Core](BiliAccount.Core)
     * [ByPassword](BiliAccount.Core.ByPassword)
