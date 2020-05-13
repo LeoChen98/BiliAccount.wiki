@@ -2,6 +2,7 @@
 项目名|备注
 --|--
 [BiliAccount](/LeoChen98/BiliAccount/wiki/BiliAccount)|BiliAccount类库
+[BiliAccount.Geetest](/LeoChen98/BiliAccount.Geetest/wiki/BiliAccount.Geetest)|Geetest验证码操作类
 [BiliAccount.TestProject](/LeoChen98/BiliAccount/wiki/BiliAccount.TestProject)|测试工程
 
 ## 支持与依赖
