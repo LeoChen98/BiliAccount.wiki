@@ -2,8 +2,8 @@
 项目名|备注
 --|--
 [BiliAccount](//github.com/LeoChen98/BiliAccount/wiki/BiliAccount)|BiliAccount类库
-[BiliAccount.Geetest](//github.com/LeoChen98/BiliAccount.Geetest)|用于处理B站账号操作过程中的极验验证码的类库
-[BiliAccount.Geetest.Controls](//github.com/LeoChen98/BiliAccount.Geetest.Controls)|用于处理B站账号操作过程中的极验验证码的控件和窗体类库
+[BiliAccount.Geetest](//github.com/LeoChen98/BiliAccount.Geetest/wiki)|用于处理B站账号操作过程中的极验验证码的类库
+[BiliAccount.Geetest.Controls](//github.com/LeoChen98/BiliAccount.Geetest.Controls/wiki)|用于处理B站账号操作过程中的极验验证码的控件和窗体类库
 [BiliAccount.TestProject](//github.com/LeoChen98/BiliAccount/wiki/BiliAccount.TestProject)|测试工程
 [BiliAccount.TestProject.Winforms](//github.com/LeoChen98/BiliAccount/wiki/BiliAccount.TestProject.Winforms)|Winform测试工程
 [BiliAccount.TestProject.WPF](//github.com/LeoChen98/BiliAccount/wiki/BiliAccount.TestProject.WPF)|WPF测试工程
