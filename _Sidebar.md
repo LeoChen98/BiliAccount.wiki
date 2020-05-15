@@ -10,6 +10,8 @@
     * [ByPassword](BiliAccount.Linq.ByPassword)
     * [ByQRCode](BiliAccount.Linq.ByQRCode)
     * [BySMS](BiliAccount.Linq.BySMS)
+    * [Device_Verify](BiliAccount.Linq.Device_Verify)
   * [Exceptions](BiliAccount.Exceptions)
 
 * [[BiliAccount.TestProject]]
+* [[BiliAccount.Core31TestProject]]
