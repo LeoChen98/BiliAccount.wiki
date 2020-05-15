@@ -1,9 +1,13 @@
 # 解决方案结构
 项目名|备注
 --|--
-[BiliAccount](/LeoChen98/BiliAccount/wiki/BiliAccount)|BiliAccount类库
-[BiliAccount.Geetest](/LeoChen98/BiliAccount.Geetest/wiki/BiliAccount.Geetest)|Geetest验证码操作类
-[BiliAccount.TestProject](/LeoChen98/BiliAccount/wiki/BiliAccount.TestProject)|测试工程
+[BiliAccount](//github.com/LeoChen98/BiliAccount/wiki/BiliAccount)|BiliAccount类库
+[BiliAccount.Geetest](//github.com/LeoChen98/BiliAccount.Geetest)|用于处理B站账号操作过程中的极验验证码的类库
+[BiliAccount.Geetest.Controls](//github.com/LeoChen98/BiliAccount.Geetest.Controls)|用于处理B站账号操作过程中的极验验证码的控件和窗体类库
+[BiliAccount.TestProject](//github.com/LeoChen98/BiliAccount/wiki/BiliAccount.TestProject)|测试工程
+[BiliAccount.TestProject.Winforms](//github.com/LeoChen98/BiliAccount/wiki/BiliAccount.TestProject.Winforms)|Winform测试工程
+[BiliAccount.TestProject.WPF](//github.com/LeoChen98/BiliAccount/wiki/BiliAccount.TestProject.WPF)|WPF测试工程
+[BiliAccount.Core31TestProject](//github.com/LeoChen98/BiliAccount/wiki/BiliAccount.Core31TestProject)|Core3.1命令行测试工程
 
 ## 支持与依赖
 框架|版本|依赖|备注
