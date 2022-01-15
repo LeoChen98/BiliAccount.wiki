@@ -2,13 +2,15 @@
 方法名|返回类型|描述
 ---|--|--
 [QrCodeRefresh_Handle](#QrCodeRefresh_Handle)|void|二维码刷新处理程序
-[QrCodeStatus_Changed_Handle](#QrCodeStatus_Changed_Handle)|void|二维码登录状态变更处理程序
+[QrCodeRefresh_Handle](#QrCodeRefresh_Handle)|void|二维码刷新处理程序
+[QrCodeUrlRefresh_Handle](#QrCodeUrlRefresh_Handle)|void|二维码刷新处理程序(仅登录url）
 
 ## 公开事件
 事件名|类型|描述
 ---|--|--
 QrCodeRefresh|QrCodeRefresh_Handle|二维码刷新事件
 QrCodeStatus_Changed|QrCodeStatus_Changed_Handle|二维码登录状态变更事件
+QrCodeUrlRefresh|QrCodeUrlRefresh_Handle|登录Url刷新事件
 
 ## 公开枚举
 枚举名|描述
@@ -22,11 +24,12 @@ QrCodeStatus_Changed|QrCodeStatus_Changed_Handle|二维码登录状态变更事�
 [DeleteObject](#DeleteObject)|bool|删除对象
 [GetQrCodeImageSource](#GetQrCodeImageSource)|System.Windows.Media.ImageSource|获取WPF显示用的ImageSource<br/>`.net standard`和`.net core`下无此方法
 [LoginByQrCode](#LoginByQrCode)|System.Drawing.Bitmap|用二维码登录(+1重载)
+[LoginByQrCodeUrl](#LoginByQrCodeUrl)|string|获取登录Url
 
 ## 内部方法
 方法名|返回类型|描述
 ---|--|--
-[RaiseQrCodeRefresh](#RaiseQrCodeRefresh)|void|调起二维码刷新
+[RaiseQrCodeRefresh](#RaiseQrCodeRefresh)|void|调起二维码刷新(+1重载)
 [RaiseQrCodeStatus_Changed](#RaiseQrCodeStatus_Changed)|void|调起二维码登录状态变更
 
 ***
@@ -52,6 +55,16 @@ public delegate void QrCodeStatus_Changed_Handle(QrCodeStatus status, Account ac
 ---|--|--
 status|[QrCodeStatus](#QrCodeStatus)|二维码状态
 account|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)|登录成功时有值，账号信息实例
+
+### QrCodeUrlRefresh_Handle
+#### 原型
+```C#
+public delegate void QrCodeUrlRefresh_Handle(string newQrCodeUrl);
+```
+#### 参数
+参数名|类型|描述
+---|--|--
+newQrCodeUrl|string|新二维码
 
 ## 公开枚举
 ### QrCodeStatus
@@ -149,13 +162,37 @@ System.Drawing.Bitmap
 --|--
 [Exceptions.InvalidColorValue](/LeoChen98/BiliAccount/wiki/BiliAccount.Exceptions)|传入了错误的颜色值
 
+### LoginByQrCodeUrl
+#### 原型
+```C#
+public static string LoginByQrCodeUrl()
+```
+
+#### 返回值
+string
+登录Url
+
+#### 注意
+`strForeground`和`strBackground`不得相等。
+
 ## 内部方法
 ### RaiseQrCodeRefresh
-#### 原型
+#### RaiseQrCodeRefresh(string newQrCodeUrl)
+##### 原型
+```C#
+internal static void RaiseQrCodeRefresh(string newQrCodeUrl)
+```
+##### 参数
+参数名|类型|描述
+---|--|--
+newQrCodeUrl|string|新二维码url
+
+#### RaiseQrCodeRefresh(Bitmap newQrCode)
+##### 原型
 ```C#
 internal static void RaiseQrCodeRefresh(Bitmap newQrCode)
 ```
-#### 参数
+##### 参数
 参数名|类型|描述
 ---|--|--
 newQrCode|System.Drawing.Bitmap|新二维码
