@@ -8,7 +8,7 @@ Refresher|System.Threading.Timer|刷新监视器
 方法名|返回类型|描述
 ---|----|--
 [CancelLogin](#CancelLogin)|void|取消登录
-[GetQrcode](#GetQrcode)|string/System.Drawing.Bitmap|获取登陆二维码
+[GetQrcode](#GetQrcode)|string/System.Drawing.Bitmap|获取登陆二维码(+1重载)
 [GetQrcodeUrl](#GetQrcodeUrl)|string|获取登陆url
 
 ## 私有方法
@@ -33,12 +33,14 @@ public static void CancelLogin()
 ```
 
 ### GetQrcode
-#### 原型
+#### GetQrcode()
+##### 原型
 ```C#
-//该重载只启动监听并返回url
 public static string GetQrcode()
 ```
 
+#### GetQrcode(Color Foreground,Color Background,bool IsBorderVisable)
+##### 原型
 ```C#
 public static Bitmap GetQrcode(Color Foreground,Color Background,bool IsBorderVisable)
 ```
